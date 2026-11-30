@@ -1,0 +1,19 @@
+@import url('https://googleapis.com');
+@import "tailwindcss";
+
+@layer base {
+  body {
+    background-color: #09090b; /* Zinc 950 */
+    color: #fafafa;
+    font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+  }
+  html {
+  scroll-behavior: smooth;
+}
+
+
+  h1, h2, h3 {
+    font-family: 'Space Grotesk', sans-serif;
+  }
+}
