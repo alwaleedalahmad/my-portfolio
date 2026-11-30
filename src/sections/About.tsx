@@ -72,7 +72,7 @@ export default function About() {
           <div className="grid grid-cols-3 gap-4 pt-8 mt-8 border-t border-zinc-800/80">
             <div>
               <span className="text-3xl font-bold text-white block">
-                10+
+                1
               </span>
               <span className="text-xs text-zinc-400">
                 Projects Built
