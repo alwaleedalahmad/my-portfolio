@@ -144,7 +144,7 @@ export default function Hero() {
                 </svg>
               </a>
               <a
-                href="https://www.linkedin.com/in/alwalid-alahmad-842156161/"
+                href="https://www.linkedin.com/in/alwaleed-alahmad-97b8a3253/"
                 target="_blank"
                 rel="noreferrer"
                 className="p-3.5 rounded-full border border-zinc-800 bg-zinc-900/50 text-zinc-400 hover:text-white hover:border-zinc-600 transition-colors"

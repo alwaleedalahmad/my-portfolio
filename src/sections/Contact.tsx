@@ -164,7 +164,7 @@ export default function Contact() {
             GitHub
           </a>
           <a
-            href="https://www.linkedin.com/in/alwalid-alahmad-842156161/"
+            href="https://www.linkedin.com/in/alwaleed-alahmad-97b8a3253/"
             target="_blank"
             rel="noreferrer"
             className="hover:text-white transition-colors"
