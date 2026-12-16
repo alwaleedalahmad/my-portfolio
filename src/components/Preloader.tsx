@@ -136,7 +136,7 @@ export default function Preloader({
         </svg>
 
         <p className="mt-4 text-xs tracking-[0.35em] text-indigo-300/60 uppercase font-mono">
-          Front-End Developer
+          Full-Stack Developer
         </p>
       </div>
     </div>
